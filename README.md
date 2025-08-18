@@ -2,7 +2,7 @@
 
 A fully functional, responsive sidebar menu built entirely from scratch using HTML and CSS.
 
-🔧 Tech Stack & Features:
+🔧Tech Stack & Features:
 <br>
 ✅ Designed with clean, semantic HTML
 <br>
