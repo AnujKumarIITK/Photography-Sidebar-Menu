@@ -13,4 +13,3 @@ A fully functional, responsive sidebar menu built entirely from scratch using HT
 ✅ Font Awesome Icons for a polished UI/UX
 <br>
 ✅ Fully responsive – adjusts smoothly across various device screen sizes.
-
